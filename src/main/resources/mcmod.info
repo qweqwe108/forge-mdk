@@ -1,0 +1,12 @@
+[
+{
+  "modid": "dabbedoutdream",
+  "name": "DabbedOutDream",
+  "description": "MVP demo: custom crop, processing, currency, and dealer villager trades.",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "authorList": ["DabbedOutDream"],
+  "credits": "Forge 1.7.10",
+  "logoFile": "pack.png"
+}
+]

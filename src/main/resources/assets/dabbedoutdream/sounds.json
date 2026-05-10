@@ -1,0 +1,6 @@
+{
+  "smoke": { "category": "player",  "sounds": [ { "name": "smoke", "stream": false } ] },
+  "dab":   { "category": "player",  "sounds": [ { "name": "dab",   "stream": false } ] },
+  "munch": { "category": "player",  "sounds": [ { "name": "munch", "stream": false } ] },
+  "cash":  { "category": "neutral", "sounds": [ { "name": "cash",  "stream": false } ] }
+}

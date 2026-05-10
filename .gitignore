@@ -1,0 +1,27 @@
+# Gradle
+.gradle/
+build/
+
+# Eclipse
+eclipse/
+*.launch
+
+# IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Forge server test files
+test-server/
+forge-1.7.10-*.jar
+minecraft_server.*.jar
+libraries/
+forge-installer.jar.log
+
+# Tester folder (dev only)
+tester/

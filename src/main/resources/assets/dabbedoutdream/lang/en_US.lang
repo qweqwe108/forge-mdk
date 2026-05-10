@@ -1,0 +1,9 @@
+item.raw_crop.name=Raw Dab Crop
+item.processed_bud.name=Processed Bud
+item.dab_seed.name=Dab Seed
+item.dabbed_dollar.name=DabbedOut Dollar
+item.dab_brownie.name=Dab Brownie
+item.dab_wax.name=Dab Wax
+tile.dab_crop.name=Dab Plant
+entity.Villager.1337.name=Dab Dealer
+itemGroup.dabbedOutDream=DabbedOutDream
